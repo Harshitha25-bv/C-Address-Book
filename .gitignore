@@ -1,0 +1,10 @@
+# Compiled executable
+addressbook
+a.out
+
+# Object files
+*.o
+
+# Generated contact data
+contacts.csv
+contacts.txt
